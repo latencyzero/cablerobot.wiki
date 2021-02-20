@@ -1,0 +1,26 @@
+# Building a Cable Robot Simulator
+
+Inspired by the [MPI CableRobot Simulator](https://www.youtube.com/watch?v=cJCsomGwdk0).
+
+Known:
+
+* 6-DOF sim
+* Eight cable each tensioned “up to 1.4 tons.” I assume metric tons. I don't know if that's the peak tension or less. Will have to do some math.
+* 348 kW across eight motors (43.5 kW each). Where the fuck do I find these??
+* VR system on board (I'll use a Valve Index, or maybe that Pixma? 8K headset)
+* 80 kg CF frame
+
+More info:
+
+* 45 kW 3-phase motors seem to be about $3k each
+* A 364T NEMA frame size is 18.5" (470 mm) in diameter
+* 45 kW inverters seem to be about $3k each
+* A suitable space and frame is a big unknown
+* Need brakes
+* Need winch drum
+* Gear reduction?
+* A 470 mm diameter winch drum has a (roughly) 210 mm torque arm. 1.4 t of tension is 13730 N. 14000 N • 0.47 m = 6580 Nm torque. Is that peak?
+
+## Proof-of-concept Model
+
+To prove this out, I'm going to build a model from Teknic xxSK servos and 8020.
