@@ -1,17 +1,27 @@
 # Building a Cable Robot Simulator
 
+![](https://i.imgur.com/SHHFAa0.png)
+
 Inspired by the [MPI CableRobot Simulator](https://www.youtube.com/watch?v=cJCsomGwdk0).
 
-Known:
+
+
+### Known:
 
 * 6-DOF sim
 * Eight cable each tensioned “up to 1.4 tons.” I assume metric tons. I don't know if that's the peak tension or less. Will have to do some math.
-* 348 kW across eight motors (43.5 kW each). Where the fuck do I find these??
+* 348 kW across eight motors (43.5 kW each). Where the fuck do I find these? ABB/Baldor?
+
+![](https://i.imgur.com/3gGMfSu.png)
+
 * VR system on board (I'll use a Valve Index, or maybe that Pixma? 8K headset)
 * 80 kg CF frame
 
 * [This 360° video](https://www.youtube.com/watch?v=ihoEf5YgKiE) shows cable configuration, states 470 HP (350 kW).
 * Platform is an icosahedron (“very light carbon fiber platform”).
+
+![](https://i.imgur.com/uAqenqe.png)
+![](https://i.imgur.com/ZMRXpyU.png)
 
 More info:
 
