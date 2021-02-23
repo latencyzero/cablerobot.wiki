@@ -25,6 +25,7 @@ Inspired by the [MPI CableRobot Simulator](https://www.youtube.com/watch?v=cJCso
 * Platform is an icosahedron (“very light carbon fiber platform”).
 
 ![](https://i.imgur.com/aGRhEDC.png)
+![](https://i.imgur.com/ncHC0gM.png)
 
 More info:
 
