@@ -12,6 +12,7 @@ Inspired by the [MPI CableRobot Simulator](https://www.youtube.com/watch?v=cJCso
 * 6-DOF sim
 * Eight cable each tensioned “up to 1.4 tons.” I assume metric tons. I don't know if that's the peak tension or less. Will have to do some math. Accelerations of platform up to 1.5 g.
 * 348 kW across eight motors (43.5 kW each). Where the fuck do I find these? ABB/Baldor?
+* “The entire safety technology, the hardware as well as the software were designed as such that the simulator cannot crash even if there have been programming errors.”
 
 ![](https://i.imgur.com/3gGMfSu.png)
 
