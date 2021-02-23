@@ -27,6 +27,8 @@ Inspired by the [MPI CableRobot Simulator](https://www.youtube.com/watch?v=cJCso
 ![](https://i.imgur.com/aGRhEDC.png)
 ![](https://i.imgur.com/ncHC0gM.png)
 
+* Frame mass: 80 kg
+
 More info:
 
 * 45 kW 3-phase motors seem to be about $3k each
