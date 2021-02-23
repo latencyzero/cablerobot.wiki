@@ -10,6 +10,9 @@ Known:
 * VR system on board (I'll use a Valve Index, or maybe that Pixma? 8K headset)
 * 80 kg CF frame
 
+* [This 360° video](https://www.youtube.com/watch?v=ihoEf5YgKiE) shows cable configuration, states 470 HP (350 kW).
+* Platform is an icosahedron (“very light carbon fiber platform”).
+
 More info:
 
 * 45 kW 3-phase motors seem to be about $3k each
