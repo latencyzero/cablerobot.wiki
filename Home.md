@@ -17,7 +17,7 @@ Inspired by the [MPI CableRobot Simulator](https://www.youtube.com/watch?v=cJCso
 ![](https://i.imgur.com/3gGMfSu.png)
 
 * VR system on board (I'll use a Valve Index, or maybe that Pixma? 8K headset)
-* 80 kg CF frame
+* 80 kg CF frame ([this source](https://www.youtube.com/watch?v=RddxaGk36NA) says 265 lb (120 kg)).
 
 * [This 360° video](https://www.youtube.com/watch?v=ihoEf5YgKiE) shows cable configuration, states 470 HP (350 kW).
 
