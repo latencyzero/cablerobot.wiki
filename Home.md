@@ -18,10 +18,11 @@ Inspired by the [MPI CableRobot Simulator](https://www.youtube.com/watch?v=cJCso
 * 80 kg CF frame
 
 * [This 360° video](https://www.youtube.com/watch?v=ihoEf5YgKiE) shows cable configuration, states 470 HP (350 kW).
-* Platform is an icosahedron (“very light carbon fiber platform”).
 
 ![](https://i.imgur.com/uAqenqe.png)
 ![](https://i.imgur.com/ZMRXpyU.png)
+
+* Platform is an icosahedron (“very light carbon fiber platform”).
 
 More info:
 
