@@ -24,6 +24,8 @@ Inspired by the [MPI CableRobot Simulator](https://www.youtube.com/watch?v=cJCso
 
 * Platform is an icosahedron (“very light carbon fiber platform”).
 
+![](https://i.imgur.com/aGRhEDC.png)
+
 More info:
 
 * 45 kW 3-phase motors seem to be about $3k each
