@@ -4,6 +4,7 @@
 
 Inspired by the [MPI CableRobot Simulator](https://www.youtube.com/watch?v=cJCsomGwdk0).
 
+[https://www.youtube.com/watch?v=CSl_-WrrDAw](https://www.youtube.com/watch?v=CSl_-WrrDAw)
 
 
 ### Known:
@@ -28,6 +29,7 @@ Inspired by the [MPI CableRobot Simulator](https://www.youtube.com/watch?v=cJCso
 ![](https://i.imgur.com/ncHC0gM.png)
 
 * Frame mass: 80 kg
+* Room dimensions: 5 m x 8 m x 5 m
 
 More info:
 
