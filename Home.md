@@ -46,3 +46,7 @@ More info:
 ## Proof-of-concept Model
 
 To prove this out, I'm going to build a model from Teknic xxSK servos and 8020.
+
+## Links
+
+* https://www.rapidtables.com/calc/electric/kW_to_Amp_Calculator.html
