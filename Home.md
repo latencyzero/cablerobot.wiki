@@ -47,6 +47,10 @@ More info:
 
 To prove this out, I’d like to build a model from Teknic xxSK servos and 8020. I also want to build a software simulation of it.
 
+### Simulation
+
+A software simulation should allow calculating static and dynamic loads in any part of the system, as well as providing a development platform for motion algorithms.
+
 ## Links
 
 * https://www.rapidtables.com/calc/electric/kW_to_Amp_Calculator.html
