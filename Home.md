@@ -52,3 +52,4 @@ To prove this out, I'm going to build a model from Teknic xxSK servos and 8020.
 * https://www.rapidtables.com/calc/electric/kW_to_Amp_Calculator.html
 * https://www.baldor.com/catalog/IDCRPM28604
 * https://www.baldorvip.com/Product/InfoPacketExternal/?id=IDCRPM28604
+* https://www.nasa.gov/simlabs/vms/technical-details
