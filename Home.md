@@ -45,7 +45,7 @@ More info:
 
 ## Proof-of-concept Model
 
-To prove this out, I'm going to build a model from Teknic xxSK servos and 8020.
+To prove this out, I’d like to build a model from Teknic xxSK servos and 8020. I also want to build a software simulation of it.
 
 ## Links
 
