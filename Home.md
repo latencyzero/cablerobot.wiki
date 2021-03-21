@@ -58,3 +58,9 @@ A software simulation should allow calculating static and dynamic loads in any p
 * https://www.baldorvip.com/Product/InfoPacketExternal/?id=IDCRPM28604
 * https://www.nasa.gov/simlabs/vms/technical-details
 * https://www.mathworks.com/products/simmechanics.html (I'd rather write it from scratch for fun, but it might be too much reinventing the wheel, even using SceneKit's physics.)
+
+### CASPR—This Is Promising!
+
+* https://www.youtube.com/watch?v=SkqohQCAgII
+* https://github.com/darwinlau/CASPR
+* https://ieeexplore.ieee.org/document/7759465
