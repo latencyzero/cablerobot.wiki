@@ -62,5 +62,6 @@ A software simulation should allow calculating static and dynamic loads in any p
 ### CASPR—This Is Promising!
 
 * https://www.youtube.com/watch?v=SkqohQCAgII
+* https://www.youtube.com/watch?v=b_24t_j1uQo
 * https://github.com/darwinlau/CASPR
 * https://ieeexplore.ieee.org/document/7759465
