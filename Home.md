@@ -4,9 +4,6 @@
 
 Inspired by the [MPI CableRobot Simulator](https://www.youtube.com/watch?v=cJCsomGwdk0).
 
-[https://www.youtube.com/watch?v=CSl_-WrrDAw](https://www.youtube.com/watch?v=CSl_-WrrDAw)
-
-
 ### Known:
 
 * 6-DOF sim
@@ -53,6 +50,9 @@ A software simulation should allow calculating static and dynamic loads in any p
 
 ## Links
 
+* https://www.youtube.com/watch?v=7HNAL8ZKdyM
+* https://www.youtube.com/watch?v=0LWx_Y9DKPc
+* https://www.youtube.com/watch?v=CSl_-WrrDAw
 * https://www.rapidtables.com/calc/electric/kW_to_Amp_Calculator.html
 * https://www.baldor.com/catalog/IDCRPM28604
 * https://www.baldorvip.com/Product/InfoPacketExternal/?id=IDCRPM28604
